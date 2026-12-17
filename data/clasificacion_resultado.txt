@@ -1,0 +1,100 @@
+Pronóstico de clasificación a los 8, fecha a fecha (N=10,000 simulaciones por foto; Elo K=6, c=0.2, nuevo=-50; logit [-1.275, 0.111, 1.008])
+Brier y log-loss por equipo (promedio en los T equipos del torneo); acierto = cuántos de los 8 reales están en los 8 con mayor probabilidad (tabla: los 8 de arriba hoy; en la fecha 1, azar = 8·8/T).
+Diferencias: Elo menos referencia, promedio por torneo, IC 95% bootstrap por torneo (negativo = el Elo es mejor en Brier).
+
+== 23 torneos 2015-I a 2026-II ==
+fecha          | Brier Elo  iguales  tabla | log-loss Elo iguales | acierto Elo iguales tabla | Brier Elo−tabla (IC)        | Brier Elo−iguales (IC)       | acierto Elo−tabla (IC)
+fecha 1        | 0.193     0.240    0.240 | 0.573       0.674 | 5.22       3.39    3.21 | -0.047 (-0.065 a -0.028) | -0.047 (-0.065 a -0.029) | +2.01 (+1.54 a +2.45)
+fecha 5        | 0.159     0.188    0.314 | 0.480       0.555 | 5.65       5.13    4.87 | -0.154 (-0.187 a -0.120) | -0.028 (-0.042 a -0.014) | +0.78 (+0.39 a +1.13)
+fecha 10       | 0.119     0.133    0.209 | 0.372       0.412 | 6.30       6.09    5.91 | -0.090 (-0.118 a -0.063) | -0.013 (-0.023 a -0.004) | +0.39 (+0.13 a +0.70)
+fecha 15       | 0.077     0.081    0.118 | 0.251       0.265 | 6.87       6.91    6.83 | -0.040 (-0.065 a -0.015) | -0.004 (-0.009 a +0.001) | +0.04 (-0.26 a +0.35)
+faltan 5       | 0.069     0.073    0.105 | 0.224       0.240 | 6.96       7.04    6.96 | -0.036 (-0.057 a -0.012) | -0.004 (-0.009 a +0.001) | +0.00 (-0.26 a +0.26)
+faltan 3       | 0.057     0.061    0.091 | 0.181       0.191 | 7.22       7.13    7.09 | -0.035 (-0.057 a -0.013) | -0.004 (-0.009 a -0.000) | +0.13 (-0.04 a +0.30)
+última         | 0.039     0.039    0.057 | 0.119       0.121 | 7.48       7.48    7.43 | -0.018 (-0.033 a -0.003) | -0.000 (-0.004 a +0.003) | +0.04 (-0.13 a +0.22)
+
+== prueba 2021-I a 2026-II (12 torneos) ==
+fecha          | Brier Elo  iguales  tabla | log-loss Elo iguales | acierto Elo iguales tabla | Brier Elo−tabla (IC)        | Brier Elo−iguales (IC)       | acierto Elo−tabla (IC)
+fecha 1        | 0.176     0.240    0.240 | 0.532       0.672 | 5.67       3.58    3.21 | -0.065 (-0.093 a -0.036) | -0.064 (-0.092 a -0.036) | +2.45 (+1.79 a +3.11)
+fecha 5        | 0.149     0.192    0.326 | 0.451       0.565 | 5.83       5.00    4.75 | -0.177 (-0.225 a -0.120) | -0.043 (-0.061 a -0.023) | +1.08 (+0.58 a +1.58)
+fecha 10       | 0.099     0.122    0.201 | 0.311       0.383 | 6.50       6.42    6.00 | -0.102 (-0.143 a -0.064) | -0.023 (-0.036 a -0.011) | +0.50 (+0.17 a +0.92)
+fecha 15       | 0.074     0.081    0.125 | 0.231       0.259 | 6.92       6.75    6.75 | -0.052 (-0.082 a -0.019) | -0.007 (-0.014 a -0.000) | +0.17 (-0.25 a +0.67)
+faltan 5       | 0.069     0.078    0.117 | 0.216       0.245 | 6.92       6.75    6.83 | -0.048 (-0.073 a -0.021) | -0.009 (-0.017 a -0.001) | +0.08 (-0.25 a +0.42)
+faltan 3       | 0.057     0.062    0.108 | 0.173       0.190 | 7.08       7.00    6.92 | -0.052 (-0.082 a -0.022) | -0.006 (-0.013 a +0.001) | +0.17 (-0.17 a +0.50)
+última         | 0.037     0.038    0.050 | 0.115       0.119 | 7.58       7.58    7.50 | -0.013 (-0.035 a +0.006) | -0.001 (-0.006 a +0.003) | +0.08 (-0.17 a +0.33)
+
+Curva por fecha, 23 torneos (Brier Elo / iguales / tabla; acierto Elo / tabla):
+   fecha  1 (n=23): 0.193 / 0.240 / 0.240   acierto 5.22 / 3.21
+   fecha  2 (n=23): 0.176 / 0.221 / 0.366   acierto 5.30 / 4.35
+   fecha  3 (n=23): 0.171 / 0.207 / 0.335   acierto 5.70 / 4.65
+   fecha  4 (n=23): 0.162 / 0.193 / 0.314   acierto 5.65 / 4.87
+   fecha  5 (n=23): 0.159 / 0.188 / 0.314   acierto 5.65 / 4.87
+   fecha  6 (n=23): 0.152 / 0.175 / 0.283   acierto 5.70 / 5.17
+   fecha  7 (n=23): 0.144 / 0.164 / 0.252   acierto 5.91 / 5.48
+   fecha  8 (n=23): 0.136 / 0.156 / 0.248   acierto 6.04 / 5.52
+   fecha  9 (n=23): 0.127 / 0.145 / 0.222   acierto 6.17 / 5.78
+   fecha 10 (n=23): 0.119 / 0.133 / 0.209   acierto 6.30 / 5.91
+   fecha 11 (n=23): 0.117 / 0.129 / 0.200   acierto 6.30 / 6.00
+   fecha 12 (n=23): 0.113 / 0.121 / 0.170   acierto 6.26 / 6.30
+   fecha 13 (n=23): 0.107 / 0.115 / 0.179   acierto 6.43 / 6.22
+   fecha 14 (n=23): 0.088 / 0.096 / 0.157   acierto 6.74 / 6.43
+   fecha 15 (n=23): 0.077 / 0.081 / 0.118   acierto 6.87 / 6.83
+   fecha 16 (n=23): 0.067 / 0.071 / 0.109   acierto 7.00 / 6.91
+   fecha 17 (n=23): 0.056 / 0.061 / 0.083   acierto 7.22 / 7.17
+   fecha 18 (n=23): 0.054 / 0.059 / 0.083   acierto 7.22 / 7.17
+   fecha 19 (n=23): 0.042 / 0.044 / 0.061   acierto 7.52 / 7.39
+   fecha 20 (n=16): 0.045 / 0.047 / 0.075   acierto 7.38 / 7.25
+
+Calibración Elo, prueba 2021-2026, todas las fechas (n=4681 equipo-fecha):
+   rango         n   prob. media  % que clasificó
+     0%–  2%    836        0.3%           0.0%
+     2%– 10%    587        5.9%           3.6%
+    10%– 25%    693       17.2%          16.2%
+    25%– 40%    507       32.2%          30.6%
+    40%– 60%    555       49.8%          49.4%
+    60%– 75%    383       67.5%          70.5%
+    75%– 90%    440       82.7%          84.5%
+    90%– 98%    309       94.1%          98.7%
+    98%–100%    371       99.6%         100.0%
+
+Calibración Elo, prueba 2021-2026, fechas 1-7 (n=1673 equipo-fecha):
+   rango         n   prob. media  % que clasificó
+     0%–  2%     55        1.0%           0.0%
+     2%– 10%    251        6.2%           5.6%
+    10%– 25%    341       17.5%          18.5%
+    25%– 40%    251       32.4%          26.3%
+    40%– 60%    307       49.7%          47.9%
+    60%– 75%    204       68.0%          73.5%
+    75%– 90%    205       82.1%          84.9%
+    90%– 98%     56       93.1%          98.2%
+    98%–100%      3       98.9%         100.0%
+
+Calibración Elo, prueba 2021-2026, fechas 8-14 (n=1673 equipo-fecha):
+   rango         n   prob. media  % que clasificó
+     0%–  2%    297        0.5%           0.0%
+     2%– 10%    228        5.8%           1.8%
+    10%– 25%    256       17.2%          13.3%
+    25%– 40%    173       32.2%          37.0%
+    40%– 60%    165       50.0%          53.9%
+    60%– 75%    124       67.0%          62.1%
+    75%– 90%    164       83.2%          85.4%
+    90%– 98%    167       94.3%          98.8%
+    98%–100%     99       99.2%         100.0%
+
+Calibración Elo, prueba 2021-2026, fecha 15 en adelante (n=1335 equipo-fecha):
+   rango         n   prob. media  % que clasificó
+     0%–  2%    484        0.1%           0.0%
+     2%– 10%    108        5.5%           2.8%
+    10%– 25%     96       16.4%          15.6%
+    25%– 40%     83       31.8%          30.1%
+    40%– 60%     83       49.9%          45.8%
+    60%– 75%     55       67.3%          78.2%
+    75%– 90%     71       83.3%          81.7%
+    90%– 98%     86       94.5%          98.8%
+    98%–100%    269       99.8%         100.0%
+
+Ejemplo 2026-II (clasificaron: america, bucaramanga, cali, medellin, millonarios, nacional, once_caldas, santa_fe)
+   fecha  1 (2026-07-24): acierto Elo 6/8, tabla -/8. nacional 88%*, tolima 73%, junior 72%, santa_fe 68%*, america 65%*, medellin 65%*, millonarios 60%*, bucaramanga 54%*, once_caldas 47%*, pasto 35%, aguilas_doradas 32%
+   fecha  5 (2026-08-23): acierto Elo 6/8, tabla 4/8. america 91%*, nacional 90%*, tolima 80%, medellin 77%*, bucaramanga 71%*, millonarios 70%*, santa_fe 54%*, junior 48%, aguilas_doradas 45%, cali 41%*, once_caldas 40%*
+   fecha 10 (2026-09-20): acierto Elo 7/8, tabla 7/8. nacional 100%*, america 95%*, medellin 89%*, santa_fe 88%*, millonarios 87%*, tolima 86%, bucaramanga 86%*, cali 64%*, once_caldas 29%*, aguilas_doradas 22%, la_equidad 17%
+   fecha 15 (2026-10-21): acierto Elo 8/8, tabla 7/8. nacional 100%*, america 99%*, bucaramanga 99%*, cali 98%*, millonarios 95%*, santa_fe 93%*, medellin 76%*, once_caldas 37%*, tolima 32%, cucuta 27%, aguilas_doradas 20%
+   fecha 19 (2026-11-12): acierto Elo 8/8, tabla 8/8. america 100%*, bucaramanga 100%*, cali 100%*, nacional 100%*, santa_fe 100%*, medellin 99%*, millonarios 96%*, once_caldas 53%*, tolima 30%, aguilas_doradas 21%, cucuta 0%

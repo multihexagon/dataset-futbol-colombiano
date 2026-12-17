@@ -1,0 +1,5 @@
+RSSSF 2024: 432 partidos; Dimayor 2024: 432 partidos
+Coinciden: 430 de 432 partidos cruzados
+Solo en RSSSF: 0; solo en la Dimayor: 0
+   DISTINTO ('2024-I', 'nacional', 'tolima', True): RSSSF ('3', '1') adj=0 '' | Dimayor ('', '') adj=0 'estado en la Dimayor: desconocido'
+   DISTINTO ('2024-I', 'patriotas', 'pereira', True): RSSSF ('0', '3') adj=1 "awarded 0-3; abandoned at 0-2 in 64' due to pitch invasion" | Dimayor ('0', '2') adj=0 ''

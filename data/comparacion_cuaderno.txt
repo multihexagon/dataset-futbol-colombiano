@@ -1,0 +1,27 @@
+
+=== A) Tu cuaderno con tus datos de la Dimayor 2024-2026 ===
+entrenamiento: 542 partidos (2024-02-03 a 2025-05-25); prueba: 575 partidos
+control de fuga (etiquetas barajadas): acierto 0.467 vs clase mayoritaria 0.464
+
+=== B) Tu cuaderno con la tabla 2015-2026 ===
+entrenamiento: 3860 partidos (2015-02-14 a 2025-05-25); prueba: 578 partidos
+control de fuga (etiquetas barajadas): acierto 0.462 vs clase mayoritaria 0.466
+
+Comparación en los MISMOS 575 partidos de prueba (fase regular, jugados desde 2025-07-01, ambos equipos con 3+ partidos previos):
+modelo                          log-loss   acierto
+siempre local                          —     46.8%
+frecuencias base (A)              1.0588         —
+tu logística, datos 2024-26       1.0470     47.8%
+tu logística, datos 2015-26       1.0195     49.4%
+Elo base (elo.py)                 1.0122     49.2%
+tu logística 2024-26 menos Elo base: +0.0348 por partido (IC 95% +0.0146 a +0.0562; negativo = gana tu modelo)
+tu logística 2015-26 menos Elo base: +0.0073 por partido (IC 95% -0.0026 a +0.0176; negativo = gana tu modelo)
+más historia (2015-26 menos 2024-26): -0.0275 (IC 95% -0.0451 a -0.0092)
+
+Coeficientes de tu logística con 2015-2026 (escala estandarizada, clase H = gana local):
+   elo_visitante         -0.148
+   elo_diff              +0.145
+   gc_visitante          +0.064
+   elo_local             +0.060
+   gc_local              -0.055
+   gf_local              +0.054

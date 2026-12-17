@@ -1,0 +1,367 @@
+equipo_id,tecnico,interino,inicio,censurado,fuente,fin
+aguilas_doradas,Néstor Otero,0,2016-11-01,1,anterior a los datos,2017-05-04
+aguilas_doradas,Óscar Pérez,0,2017-05-04,0,Wikipedia 2017,2017-08-12
+aguilas_doradas,Diego Edison Umaña,0,2017-08-12,0,Wikipedia 2017,2017-12-13
+aguilas_doradas,Hernán Torres,0,2017-12-13,0,Wikipedia 2018,2018-05-31
+aguilas_doradas,Jorge Luis Bernal,0,2018-05-31,0,Wikipedia 2018,2019-03-01
+aguilas_doradas,Sergio Guzmán,1,2019-03-01,0,Wikipedia 2019,2019-03-11
+aguilas_doradas,Ever Hugo Almeida,0,2019-03-11,0,Wikipedia 2019,2019-04-04
+aguilas_doradas,Eduardo Cruz,1,2019-04-04,0,Wikipedia 2019,2019-06-12
+aguilas_doradas,Flabio Torres,0,2019-06-12,0,Wikipedia 2019,2019-12-12
+aguilas_doradas,Francesco Stifano,0,2019-12-12,0,Wikipedia 2020,2021-01-04
+aguilas_doradas,Hubert Bodhert,0,2021-01-04,0,Wikipedia 2021,2021-03-03
+aguilas_doradas,Francesco Stifano,0,2021-03-03,0,Wikipedia 2021,2021-11-16
+aguilas_doradas,Johan Fano,0,2021-11-16,0,Wikipedia 2021,2021-12-31
+aguilas_doradas,Leonel Álvarez,0,2021-12-31,0,Wikipedia 2022,2022-12-30
+aguilas_doradas,Lucas González,0,2022-12-30,0,Wikipedia 2023,2023-06-28
+aguilas_doradas,César Farías,0,2023-06-28,0,Wikipedia 2023,2024-01-15
+aguilas_doradas,Hernán Darío Gómez,0,2024-01-15,0,Wikipedia 2024,2024-03-28
+aguilas_doradas,José Luis García,0,2024-03-28,0,Wikipedia 2024,2024-10-08
+aguilas_doradas,Juan Pablo Buch,0,2024-10-08,0,Wikipedia 2024,2024-12-17
+aguilas_doradas,Pedro Depablos,0,2024-12-17,0,Wikipedia 2025,2025-03-22
+aguilas_doradas,Gustavo Florentín,0,2025-03-22,0,Wikipedia 2025,2025-04-23
+aguilas_doradas,Jhann Carlos López,1,2025-04-23,0,Wikipedia 2025,2025-06-24
+aguilas_doradas,Pablo De Muner,0,2025-06-24,0,Wikipedia 2025,2025-08-27
+aguilas_doradas,Jhann Carlos López,1,2025-08-27,0,Wikipedia 2025,2025-09-05
+aguilas_doradas,Jonathan Risueño,0,2025-09-05,0,Wikipedia 2025,2025-12-17
+aguilas_doradas,Juan David Niño,0,2025-12-17,0,Wikipedia 2026,2026-06-16
+aguilas_doradas,Flavio Robatto,0,2026-06-16,0,Wikipedia 2026,
+alianza_petrolera,Jorge Luis Bernal,0,2016-11-01,1,anterior a los datos,2017-10-24
+alianza_petrolera,Juan Cruz Real,0,2017-10-24,0,Wikipedia 2017,2018-09-24
+alianza_petrolera,Diego Estrada,1,2018-09-24,0,Wikipedia 2018,2018-10-07
+alianza_petrolera,César Torres,0,2018-10-07,0,Wikipedia 2018,2020-11-15
+alianza_petrolera,Dayron Montesino,1,2020-11-15,0,Wikipedia 2020,2020-12-09
+alianza_petrolera,Wilson Gutiérrez,0,2020-12-09,0,Wikipedia 2021,2021-02-26
+alianza_petrolera,Dayron Montesino,1,2021-02-26,0,Wikipedia 2021,2021-03-07
+alianza_petrolera,Hubert Bodhert,0,2021-03-07,0,Wikipedia 2021,2023-06-25
+alianza_petrolera,César Torres,0,2023-06-25,0,Wikipedia 2023,2024-04-06
+alianza_petrolera,Hubert Bodhert,0,2024-04-06,0,Wikipedia 2024,2026-02-18
+alianza_petrolera,Camilo Ayala,0,2026-02-18,0,Wikipedia 2026,2026-08-30
+alianza_petrolera,Leonardo Torres,1,2026-08-30,0,Wikipedia 2026,2026-09-04
+alianza_petrolera,Flabio Torres,0,2026-09-04,0,Wikipedia 2026,
+america,Hernán Torres,0,2016-11-01,1,anterior a los datos,2017-09-04
+america,Jorge da Silva,0,2017-09-04,0,Wikipedia 2017,2018-03-26
+america,Carlos Asprilla,1,2018-03-26,0,Wikipedia 2018,2018-04-04
+america,Pedro Felício Santos,0,2018-04-04,0,Wikipedia 2018,2018-08-20
+america,Jersson González,1,2018-08-20,0,Wikipedia 2018,2018-08-26
+america,Fernando Castro,0,2018-08-26,0,Wikipedia 2018,2019-04-15
+america,Jersson González,1,2019-04-15,0,Wikipedia 2019,2019-06-13
+america,Alexandre Guimarães,0,2019-06-13,0,Wikipedia 2019,2020-07-13
+america,Juan Cruz Real,0,2020-07-13,0,Wikipedia 2020,2021-04-28
+america,Jersson González,1,2021-04-28,0,Wikipedia 2021,2021-06-16
+america,Juan Carlos Osorio,0,2021-06-16,0,Wikipedia 2021,2022-03-31
+america,Pompilio Páez,1,2022-03-31,0,Wikipedia 2022,2022-04-06
+america,Alexandre Guimarães,0,2022-04-06,0,Wikipedia 2022,2023-06-29
+america,Lucas González,0,2023-06-29,0,Wikipedia 2023,2024-01-15
+america,Álex Escobar,1,2024-01-15,0,Wikipedia 2024,2024-01-23
+america,César Farías,0,2024-01-23,0,Wikipedia 2024,2024-05-07
+america,Jorge da Silva,0,2024-05-07,0,Wikipedia 2024,2025-06-25
+america,Diego Raimondi,0,2025-06-25,0,Wikipedia 2025,2025-09-01
+america,Álex Escobar,1,2025-09-01,0,Wikipedia 2025,2025-09-09
+america,David González,0,2025-09-09,0,Wikipedia 2025,
+boyaca_chico,Jhon Jaime Gómez,0,2016-11-01,1,anterior a los datos,2020-09-02
+boyaca_chico,Belmer Aguilar,0,2020-09-02,0,Wikipedia 2020,2021-01-14
+boyaca_chico,Mario García,0,2021-01-14,0,Wikipedia 2021,2023-08-17
+boyaca_chico,Belmer Aguilar,0,2023-08-17,0,Wikipedia 2023,2023-12-19
+boyaca_chico,Miguel Caneo,0,2023-12-19,0,Wikipedia 2024,2024-02-12
+boyaca_chico,Jhon Jaime Gómez,1,2024-02-12,0,Wikipedia 2024,2024-10-07
+boyaca_chico,Sergio Migliaccio,0,2024-10-07,0,Wikipedia 2024,2024-10-27
+boyaca_chico,Juan Carlos Álvarez,0,2024-10-27,0,Wikipedia 2024,2025-02-23
+boyaca_chico,Roberto Torres,0,2025-02-23,0,Wikipedia 2025,2025-04-24
+boyaca_chico,Flabio Torres,0,2025-04-24,0,Wikipedia 2025,2026-02-17
+boyaca_chico,Jhon Jaime Gómez,0,2026-02-17,0,Wikipedia 2026,
+bucaramanga,Flabio Torres,0,2016-11-01,1,anterior a los datos,2016-12-18
+bucaramanga,Harold Rivera,0,2016-12-18,0,Wikipedia 2017,2017-03-09
+bucaramanga,Fernando Castro,0,2017-03-09,0,Wikipedia 2017,2017-08-02
+bucaramanga,Jaime de la Pava,0,2017-08-02,0,Wikipedia 2017,2017-12-15
+bucaramanga,Diego Cagna,0,2017-12-15,0,Wikipedia 2018,2018-04-22
+bucaramanga,Adolfo León Holguín,1,2018-04-22,0,Wikipedia 2018,2018-05-21
+bucaramanga,Carlos Mario Hoyos,0,2018-05-21,0,Wikipedia 2018,2018-08-20
+bucaramanga,Óscar Serrano,1,2018-08-20,0,Wikipedia 2018,2018-11-21
+bucaramanga,Flabio Torres,0,2018-11-21,0,Wikipedia 2019,2019-02-18
+bucaramanga,Carlos Giraldo,0,2019-02-18,0,Wikipedia 2019,2019-04-24
+bucaramanga,Óscar Serrano,1,2019-04-24,0,Wikipedia 2019,2019-05-09
+bucaramanga,Hernán Torres,0,2019-05-09,0,Wikipedia 2019,2019-09-09
+bucaramanga,Sergio Novoa,1,2019-09-09,0,Wikipedia 2019,2019-11-05
+bucaramanga,José Manuel Rodríguez,0,2019-11-05,0,Wikipedia 2020,2020-02-17
+bucaramanga,Jorge Amado Nunes,1,2020-02-17,0,Wikipedia 2020,2020-02-23
+bucaramanga,Guillermo Sanguinetti,0,2020-02-23,0,Wikipedia 2020,2021-02-15
+bucaramanga,Sergio Novoa,1,2021-02-15,0,Wikipedia 2021,2021-02-23
+bucaramanga,Luis Fernando Suárez,0,2021-02-23,0,Wikipedia 2021,2021-07-08
+bucaramanga,Óscar Upegui,0,2021-07-08,0,Wikipedia 2021,2021-09-01
+bucaramanga,Sergio Novoa,1,2021-09-01,0,Wikipedia 2021,2021-09-13
+bucaramanga,Néstor Craviotto,0,2021-09-13,0,Wikipedia 2021,2022-02-24
+bucaramanga,Armando Osma,0,2022-02-24,0,Wikipedia 2022,2022-10-10
+bucaramanga,Jorge Ramoa,0,2022-10-10,0,Wikipedia 2022,2022-12-05
+bucaramanga,Raúl Armando,0,2022-12-05,0,Wikipedia 2023,2023-04-03
+bucaramanga,Alexis Márquez,0,2023-04-03,0,Wikipedia 2023,2023-09-26
+bucaramanga,Rubén Zapata / Diego Vargas,0,2023-09-26,0,Wikipedia 2023,2023-10-11
+bucaramanga,Jorge Ramoa,0,2023-10-11,0,Wikipedia 2023,2023-12-01
+bucaramanga,Rafael Dudamel,0,2023-12-01,0,Wikipedia 2024,2024-12-18
+bucaramanga,Gustavo Florentín,0,2024-12-18,0,Wikipedia 2025,2025-03-14
+bucaramanga,Andrey Moreno,1,2025-03-14,0,Wikipedia 2025,2025-03-23
+bucaramanga,Leonel Álvarez,0,2025-03-23,0,Wikipedia 2025,2026-04-09
+bucaramanga,Wilbert Perea,1,2026-04-09,0,Wikipedia 2026,2026-05-27
+bucaramanga,Pablo Peirano,0,2026-05-27,0,Wikipedia 2026,
+cali,Mario Yepes,0,2016-11-01,1,anterior a los datos,2017-03-13
+cali,Héctor Cárdenas,0,2017-03-13,0,Wikipedia 2017,2017-10-17
+cali,Sergio Angulo,1,2017-10-17,0,Wikipedia 2017,2017-12-09
+cali,Gerardo Pelusso,0,2017-12-09,0,Wikipedia 2018,2018-12-02
+cali,Lucas Pusineri,0,2018-12-02,0,Wikipedia 2019,2019-12-13
+cali,Alfredo Arias,0,2019-12-13,0,Wikipedia 2020,2021-09-08
+cali,Rafael Dudamel,0,2021-09-08,0,Wikipedia 2021,2022-07-09
+cali,Mayer Candelo,0,2022-07-09,0,Wikipedia 2022,2022-09-22
+cali,Sergio Angulo,1,2022-09-22,0,Wikipedia 2022,2022-10-02
+cali,Jorge Luis Pinto,0,2022-10-02,0,Wikipedia 2022,2023-07-14
+cali,Jaime de la Pava,0,2023-07-14,0,Wikipedia 2023,2024-03-18
+cali,Hernando Patiño,1,2024-03-18,0,Wikipedia 2024,2024-06-08
+cali,Hernán Torres,0,2024-06-08,0,Wikipedia 2024,2024-09-19
+cali,Sergio Herrera,0,2024-09-19,0,Wikipedia 2024,2024-11-14
+cali,Alfredo Arias,0,2024-11-14,0,Wikipedia 2025,2025-06-18
+cali,Alberto Gamero,0,2025-06-18,0,Wikipedia 2025,2026-03-09
+cali,Rafael Dudamel,0,2026-03-09,0,Wikipedia 2026,
+cortulua,Jaime de la Pava,0,2016-11-01,1,anterior a los datos,2017-05-30
+cortulua,Néstor Otero,0,2017-05-30,0,Wikipedia 2017,2022-01-03
+cortulua,Manuel Suárez Jiménez,0,2022-01-03,0,Wikipedia 2022,2022-05-02
+cortulua,Fernando Velasco,1,2022-05-02,0,Wikipedia 2022,2022-05-24
+cortulua,César Torres,0,2022-05-24,0,Wikipedia 2022,2022-09-19
+cortulua,Fernando Velasco,0,2022-09-19,0,Wikipedia 2022,
+cucuta,Lucas Pusineri,0,2016-11-01,1,anterior a los datos,2018-12-24
+cucuta,Sebastián Méndez,0,2018-12-24,0,Wikipedia 2019,2019-05-10
+cucuta,Pablo Garabello,0,2019-05-10,0,Wikipedia 2019,2019-08-14
+cucuta,Guillermo Sanguinetti,0,2019-08-14,0,Wikipedia 2019,2020-01-05
+cucuta,Jairo Patiño,0,2020-01-05,0,Wikipedia 2020,2020-02-17
+cucuta,Jorge Artigas,0,2020-02-17,0,Wikipedia 2020,2020-11-04
+cucuta,David Suárez,0,2020-11-04,0,Wikipedia 2020,2026-02-05
+cucuta,Richard Páez,0,2026-02-05,0,Wikipedia 2026,2026-08-16
+cucuta,Nicolás Chiesa,0,2026-08-16,0,Wikipedia 2026,
+envigado,Ismael Rescalvo,0,2016-11-01,1,anterior a los datos,2017-08-02
+envigado,Rubén Darío Bedoya,0,2017-08-02,0,Wikipedia 2017,2018-08-23
+envigado,Juan Carlos Ramírez,1,2018-08-23,0,Wikipedia 2018,2018-09-25
+envigado,Eduardo Lara,0,2018-09-25,0,Wikipedia 2018,2019-09-23
+envigado,José Arastey,1,2019-09-23,0,Wikipedia 2019,2021-03-25
+envigado,Andrés Orozco,1,2021-03-25,0,Wikipedia 2021,2021-05-18
+envigado,Alberto Suárez,0,2021-05-18,0,Wikipedia 2021,2023-07-25
+envigado,Andrés Orozco,1,2023-07-25,0,Wikipedia 2023,2023-09-26
+envigado,Dayron Pérez,0,2023-09-26,0,Wikipedia 2023,2024-04-01
+envigado,Alexis Márquez,0,2024-04-01,0,Wikipedia 2024,2024-09-08
+envigado,Andrés Orozco,0,2024-09-08,0,Wikipedia 2024,
+fortaleza,Sebastián Oliveros,0,2016-11-01,1,anterior a los datos,2026-07-08
+fortaleza,Diego Arias,0,2026-07-08,0,Wikipedia 2026,
+huila,Virgilio Puerto,0,2016-11-01,1,anterior a los datos,2016-12-12
+huila,Jorge Vivaldo,0,2016-12-12,0,Wikipedia 2017,2017-05-22
+huila,Jorge Bermúdez,1,2017-05-22,0,Wikipedia 2017,2017-06-06
+huila,Néstor Craviotto,0,2017-06-06,0,Wikipedia 2017,2018-09-10
+huila,Dayron Pérez,1,2018-09-10,0,Wikipedia 2018,2019-03-19
+huila,Luis Fernando Herrera,0,2019-03-19,0,Wikipedia 2019,2019-08-15
+huila,Jorge Luis Bernal,0,2019-08-15,0,Wikipedia 2019,2019-10-26
+huila,Dayron Pérez,1,2019-10-26,0,Wikipedia 2019,2021-08-18
+huila,Alberto Rujana,0,2021-08-18,0,Wikipedia 2021,2021-10-25
+huila,Carlos Abella,0,2021-10-25,0,Wikipedia 2021,2023-08-22
+huila,Diego Corredor,0,2023-08-22,0,Wikipedia 2023,
+jaguares,Hubert Bodhert,0,2016-11-01,1,anterior a los datos,2017-12-05
+jaguares,José Manuel Rodríguez,0,2017-12-05,0,Wikipedia 2018,2018-08-29
+jaguares,Flavio Robatto,0,2018-08-29,0,Wikipedia 2018,2018-10-28
+jaguares,Julio Méndez,1,2018-10-28,0,Wikipedia 2018,2018-11-12
+jaguares,John Jairo Bodmer,0,2018-11-12,0,Wikipedia 2019,2019-03-15
+jaguares,Óscar Upegui,0,2019-03-15,0,Wikipedia 2019,2019-08-27
+jaguares,John Jairo Bodmer,1,2019-08-27,0,Wikipedia 2019,2019-09-30
+jaguares,Juan Cruz Real,0,2019-09-30,0,Wikipedia 2019,2020-07-17
+jaguares,Alberto Suárez,0,2020-07-17,0,Wikipedia 2020,2021-05-25
+jaguares,César Torres,0,2021-05-25,0,Wikipedia 2021,2022-05-27
+jaguares,Grigori Méndez,0,2022-05-27,0,Wikipedia 2022,2022-09-13
+jaguares,Alexis Márquez,0,2022-09-13,0,Wikipedia 2022,2022-11-16
+jaguares,Carlos Restrepo,0,2022-11-16,0,Wikipedia 2023,2023-05-27
+jaguares,Pompilio Páez,0,2023-05-27,0,Wikipedia 2023,2023-08-23
+jaguares,Julio Méndez,1,2023-08-23,0,Wikipedia 2023,2023-09-21
+jaguares,Carlos Mario Hoyos,0,2023-09-21,0,Wikipedia 2023,2023-11-15
+jaguares,Hubert Bodhert,0,2023-11-15,0,Wikipedia 2024,2024-04-03
+jaguares,Carlos Echeverry,1,2024-04-03,0,Wikipedia 2024,2024-05-24
+jaguares,Néstor Craviotto,0,2024-05-24,0,Wikipedia 2024,2024-08-21
+jaguares,Édgar Carvajal,0,2024-08-21,0,Wikipedia 2024,2025-11-28
+jaguares,Alexis Márquez,0,2025-11-28,0,Wikipedia 2026,2026-02-16
+jaguares,Gustavo Florentín,0,2026-02-16,0,Wikipedia 2026,2026-03-16
+jaguares,Julio Méndez,1,2026-03-16,0,Wikipedia 2026,2026-03-31
+jaguares,Hubert Bodhert,0,2026-03-31,0,Wikipedia 2026,2026-09-28
+jaguares,Julio Méndez,1,2026-09-28,0,Wikipedia 2026,
+junior,Giovanni Hernández,0,2016-11-01,1,anterior a los datos,2016-12-21
+junior,Alberto Gamero,0,2016-12-21,0,Wikipedia 2017,2017-03-29
+junior,Julio Comesaña,0,2017-03-29,0,Wikipedia 2017,2017-12-14
+junior,Alexis Mendoza,0,2017-12-14,0,Wikipedia 2018,2018-04-09
+junior,Fernel Díaz,1,2018-04-09,0,Wikipedia 2018,2018-04-12
+junior,Julio Comesaña,0,2018-04-12,0,Wikipedia 2018,2018-12-21
+junior,Luis Fernando Suárez,0,2018-12-21,0,Wikipedia 2019,2019-05-03
+junior,Luis Grau,1,2019-05-03,0,Wikipedia 2019,2019-05-05
+junior,Julio Comesaña,0,2019-05-05,0,Wikipedia 2019,2020-09-14
+junior,Luis Amaranto Perea,0,2020-09-14,0,Wikipedia 2020,2021-08-17
+junior,Arturo Reyes,0,2021-08-17,0,Wikipedia 2021,2021-12-20
+junior,Juan Cruz Real,0,2021-12-20,0,Wikipedia 2022,2022-09-11
+junior,Julio Comesaña,0,2022-09-11,0,Wikipedia 2022,2022-11-18
+junior,Arturo Reyes,0,2022-11-18,0,Wikipedia 2022,2023-03-15
+junior,Hernán Darío Gómez,0,2023-03-15,0,Wikipedia 2023,2023-08-17
+junior,Arturo Reyes,0,2023-08-17,0,Wikipedia 2023,2024-09-03
+junior,César Farías,0,2024-09-03,0,Wikipedia 2024,2025-06-23
+junior,Alfredo Arias,0,2025-06-23,0,Wikipedia 2025,2026-09-01
+junior,Sebastián Viera,0,2026-09-01,0,Wikipedia 2026,
+la_equidad,Arturo Boyacá,0,2016-11-01,1,anterior a los datos,2017-06-02
+la_equidad,Luis Fernando Suárez,0,2017-06-02,0,Wikipedia 2017,2018-12-26
+la_equidad,Humberto Sierra,0,2018-12-26,0,Wikipedia 2019,2019-09-01
+la_equidad,Guillermo Rivera,1,2019-09-01,0,Wikipedia 2019,2020-01-07
+la_equidad,Alexis García,0,2020-01-07,0,Wikipedia 2020,2025-02-22
+la_equidad,Juan Mahecha,1,2025-02-22,0,Wikipedia 2025,2025-03-05
+la_equidad,Jhon Jairo Bodmer,0,2025-03-05,0,Wikipedia 2025,2025-05-12
+la_equidad,Juan Mahecha,1,2025-05-12,0,Wikipedia 2025,2025-06-03
+la_equidad,Diego Merino,0,2025-06-03,0,Wikipedia 2025,2025-10-08
+la_equidad,Daniel Gómez,1,2025-10-08,0,Wikipedia 2025,2025-12-21
+la_equidad,Ricardo Valiño,0,2025-12-21,0,Wikipedia 2026,
+leones,Juan Carlos Álvarez,0,2016-11-01,1,anterior a los datos,2018-08-24
+leones,Mauricio Martínez,1,2018-08-24,0,Wikipedia 2018,2018-08-27
+leones,Luis Amaranto Perea,0,2018-08-27,0,Wikipedia 2018,
+llaneros,Pedro Depablos,0,2016-11-01,1,anterior a los datos,2024-12-16
+llaneros,Jaime de la Pava,0,2024-12-16,0,Wikipedia 2025,2025-03-09
+llaneros,José Luis García,0,2025-03-09,0,Wikipedia 2025,2026-10-15
+llaneros,Wilmer Sandoval,1,2026-10-15,0,Wikipedia 2026,
+magdalena,Harold Rivera,0,2016-11-01,1,anterior a los datos,2019-06-12
+magdalena,Pedro Sarmiento,0,2019-06-12,0,Wikipedia 2019,2019-09-16
+magdalena,Carlos Silva,0,2019-09-16,0,Wikipedia 2019,2022-04-12
+magdalena,Claudio Rodríguez,0,2022-04-12,0,Wikipedia 2022,2023-05-27
+magdalena,Harold Rivera,0,2023-05-27,0,Wikipedia 2023,2025-03-13
+magdalena,Alexis García,0,2025-03-13,0,Wikipedia 2025,2025-07-29
+magdalena,Gerardo Bedoya,0,2025-07-29,0,Wikipedia 2025,2025-08-03
+magdalena,Carlos Silva,1,2025-08-03,0,Wikipedia 2025,
+medellin,Leonel Álvarez,0,2016-11-01,1,anterior a los datos,2016-12-14
+medellin,Luis Zubeldía,0,2016-12-14,0,Wikipedia 2017,2017-06-11
+medellin,Juan José Peláez,0,2017-06-11,0,Wikipedia 2017,2017-10-16
+medellin,Ismael Rescalvo,0,2017-10-16,0,Wikipedia 2017,2018-06-15
+medellin,Octavio Zambrano,0,2018-06-15,0,Wikipedia 2018,2019-04-05
+medellin,Ricardo Calle,1,2019-04-05,0,Wikipedia 2019,2019-05-14
+medellin,Alexis Mendoza,0,2019-05-14,0,Wikipedia 2019,2019-09-04
+medellin,Aldo Bobadilla,0,2019-09-04,0,Wikipedia 2019,2020-10-02
+medellin,Javier Álvarez,0,2020-10-02,0,Wikipedia 2020,2020-11-15
+medellin,Humberto Sierra,1,2020-11-15,0,Wikipedia 2020,2020-12-11
+medellin,Hernán Darío Gómez,0,2020-12-11,0,Wikipedia 2021,2021-09-07
+medellin,Julio Comesaña,0,2021-09-07,0,Wikipedia 2021,2022-06-28
+medellin,David González,0,2022-06-28,0,Wikipedia 2022,2023-05-09
+medellin,Sebastián Botero,1,2023-05-09,0,Wikipedia 2023,2023-07-04
+medellin,Alfredo Arias,0,2023-07-04,0,Wikipedia 2023,2024-08-07
+medellin,Alejandro Restrepo,0,2024-08-07,0,Wikipedia 2024,2026-04-21
+medellin,Sebastián Botero,1,2026-04-21,0,Wikipedia 2026,2026-06-02
+medellin,Luis Amaranto Perea,0,2026-06-02,0,Wikipedia 2026,
+millonarios,Diego Cocca,0,2016-11-01,1,anterior a los datos,2016-12-22
+millonarios,Miguel Ángel Russo,0,2016-12-22,0,Wikipedia 2017,2018-11-13
+millonarios,Jorge Luis Pinto,0,2018-11-13,0,Wikipedia 2019,2019-12-03
+millonarios,Alberto Gamero,0,2019-12-03,0,Wikipedia 2020,2025-01-04
+millonarios,David González,0,2025-01-04,0,Wikipedia 2025,2025-08-22
+millonarios,Hernán Torres,0,2025-08-22,0,Wikipedia 2025,2026-01-29
+millonarios,Omar Rodríguez,1,2026-01-29,0,Wikipedia 2026,2026-02-02
+millonarios,Fabián Bustos,0,2026-02-02,0,Wikipedia 2026,2026-09-01
+millonarios,Omar Rodríguez,1,2026-09-01,0,Wikipedia 2026,2026-09-03
+millonarios,Alberto Gamero,0,2026-09-03,0,Wikipedia 2026,
+nacional,Reinaldo Rueda,0,2016-11-01,1,anterior a los datos,2017-06-21
+nacional,Juan Manuel Lillo,0,2017-06-21,0,Wikipedia 2017,2017-12-19
+nacional,Jorge Almirón,0,2017-12-19,0,Wikipedia 2018,2018-08-30
+nacional,Hernán Darío Herrera,1,2018-08-30,0,Wikipedia 2018,2018-11-02
+nacional,Paulo Autuori,0,2018-11-02,0,Wikipedia 2018,2019-05-24
+nacional,Alejandro Restrepo,1,2019-05-24,0,Wikipedia 2019,2019-06-10
+nacional,Juan Carlos Osorio,0,2019-06-10,0,Wikipedia 2019,2020-11-05
+nacional,Alejandro Restrepo,1,2020-11-05,0,Wikipedia 2020,2020-11-30
+nacional,Alexandre Guimarães,0,2020-11-30,0,Wikipedia 2021,2021-06-09
+nacional,Alejandro Restrepo,0,2021-06-09,0,Wikipedia 2021,2022-03-01
+nacional,Hernán Darío Herrera,0,2022-03-01,0,Wikipedia 2022,2022-09-06
+nacional,Pedro Sarmiento,1,2022-09-06,0,Wikipedia 2022,2022-10-13
+nacional,Paulo Autuori,0,2022-10-13,0,Wikipedia 2022,2023-07-06
+nacional,William Amaral,0,2023-07-06,0,Wikipedia 2023,2023-10-09
+nacional,Jhon Jairo Bodmer,0,2023-10-09,0,Wikipedia 2023,2024-02-23
+nacional,Juan Camilo Pérez,1,2024-02-23,0,Wikipedia 2024,2024-03-02
+nacional,Pablo Repetto,0,2024-03-02,0,Wikipedia 2024,2024-08-28
+nacional,Efraín Juárez,0,2024-08-28,0,Wikipedia 2024,2025-01-20
+nacional,Javier Gandolfi,0,2025-01-20,0,Wikipedia 2025,2025-09-16
+nacional,Diego Arias,1,2025-09-16,0,Wikipedia 2025,2026-06-27
+nacional,Lucas González,0,2026-06-27,0,Wikipedia 2026,
+once_caldas,Hernán Lisi,0,2016-11-01,1,anterior a los datos,2017-04-24
+once_caldas,Herney Duque,1,2017-04-24,0,Wikipedia 2017,2017-06-02
+once_caldas,Francisco Maturana,0,2017-06-02,0,Wikipedia 2017,2017-11-14
+once_caldas,Herney Duque,1,2017-11-14,0,Wikipedia 2017,2017-12-07
+once_caldas,Hubert Bodhert,0,2017-12-07,0,Wikipedia 2018,2021-01-03
+once_caldas,Eduardo Lara,0,2021-01-03,0,Wikipedia 2021,2021-08-15
+once_caldas,Fernando Dortti,1,2021-08-15,0,Wikipedia 2021,2021-08-27
+once_caldas,Diego Corredor,0,2021-08-27,0,Wikipedia 2021,2023-02-13
+once_caldas,Elkin Soto,1,2023-02-13,0,Wikipedia 2023,2023-03-05
+once_caldas,Pedro Sarmiento,0,2023-03-05,0,Wikipedia 2023,2023-10-23
+once_caldas,Hernán Darío Herrera,0,2023-10-23,0,Wikipedia 2023,2026-09-26
+once_caldas,Carlos Valencia,1,2026-09-26,0,Wikipedia 2026,
+pasto,José Fernando Santa,0,2016-11-01,1,anterior a los datos,2016-12-18
+pasto,Flabio Torres,0,2016-12-18,0,Wikipedia 2017,2018-08-06
+pasto,Hernán Lisi,0,2018-08-06,0,Wikipedia 2018,2018-10-19
+pasto,Jairo Enríquez,1,2018-10-19,0,Wikipedia 2018,2018-11-28
+pasto,Alexis García,0,2018-11-28,0,Wikipedia 2019,2019-09-16
+pasto,Jairo Enríquez,1,2019-09-16,0,Wikipedia 2019,2019-10-02
+pasto,Octavio Zambrano,0,2019-10-02,0,Wikipedia 2019,2019-12-04
+pasto,Diego Corredor,0,2019-12-04,0,Wikipedia 2020,2021-04-09
+pasto,Giovanny Ruiz,0,2021-04-09,0,Wikipedia 2021,2021-08-10
+pasto,Flabio Torres,0,2021-08-10,0,Wikipedia 2021,2023-11-16
+pasto,Jersson González,0,2023-11-16,0,Wikipedia 2024,2024-02-25
+pasto,René Rosero,1,2024-02-25,0,Wikipedia 2024,2024-04-08
+pasto,Gustavo Florentín,0,2024-04-08,0,Wikipedia 2024,2024-12-30
+pasto,Camilo Ayala,0,2024-12-30,0,Wikipedia 2025,2025-09-26
+pasto,René Rosero,1,2025-09-26,0,Wikipedia 2025,2025-12-01
+pasto,Jonathan Risueño,0,2025-12-01,0,Wikipedia 2026,2026-08-24
+pasto,René Rosero,0,2026-08-24,0,Wikipedia 2026,2026-10-12
+pasto,Diego Merino,0,2026-10-12,0,Wikipedia 2026,
+patriotas,Harold Rivera,0,2016-11-01,1,anterior a los datos,2016-12-14
+patriotas,Diego Corredor,0,2016-12-14,0,Wikipedia 2017,2019-10-03
+patriotas,Nelson Gómez,0,2019-10-03,0,Wikipedia 2019,2020-11-17
+patriotas,Abel Segovia,0,2020-11-17,0,Wikipedia 2020,2021-05-10
+patriotas,Jhon Mario Ramírez,0,2021-05-10,0,Wikipedia 2021,2021-06-26
+patriotas,Jorge Luis Bernal,0,2021-06-26,0,Wikipedia 2021,2021-08-17
+patriotas,Juan David Niño,0,2021-08-17,0,Wikipedia 2021,2022-02-10
+patriotas,Arturo Boyacá,0,2022-02-10,0,Wikipedia 2022,2022-06-06
+patriotas,José Eugenio Hernández,0,2022-06-06,0,Wikipedia 2022,2022-10-01
+patriotas,Fabián Torres,0,2022-10-01,0,Wikipedia 2022,2023-12-11
+patriotas,Harold Rivera,0,2023-12-11,0,Wikipedia 2024,2024-09-16
+patriotas,Dayron Pérez,0,2024-09-16,0,Wikipedia 2024,
+pereira,Néstor Craviotto,0,2016-11-01,1,anterior a los datos,2020-11-03
+pereira,Alexis Márquez,1,2020-11-03,0,Wikipedia 2020,2020-12-30
+pereira,Jorge Artigas,0,2020-12-30,0,Wikipedia 2021,2021-02-26
+pereira,Alexis Márquez,0,2021-02-26,0,Wikipedia 2021,2022-05-20
+pereira,Alejandro Restrepo,0,2022-05-20,0,Wikipedia 2022,2023-11-30
+pereira,Leonel Álvarez,0,2023-11-30,0,Wikipedia 2024,2024-06-18
+pereira,Luis Fernando Suárez,0,2024-06-18,0,Wikipedia 2024,2025-04-03
+pereira,Jorge Enrique Patiño,1,2025-04-03,0,Wikipedia 2025,2025-04-12
+pereira,Rafael Dudamel,0,2025-04-12,0,Wikipedia 2025,2025-10-29
+pereira,Cristian Galíndez,1,2025-10-29,0,Wikipedia 2025,2025-12-30
+pereira,Arturo Reyes,0,2025-12-30,0,Wikipedia 2026,2026-10-06
+pereira,Alexis Márquez,0,2026-10-06,0,Wikipedia 2026,
+santa_fe,Gustavo Costas,0,2016-11-01,1,anterior a los datos,2017-06-14
+santa_fe,Gregorio Pérez,0,2017-06-14,0,Wikipedia 2017,2018-04-14
+santa_fe,Agustín Julio,1,2018-04-14,0,Wikipedia 2018,2018-06-12
+santa_fe,Guillermo Sanguinetti,0,2018-06-12,0,Wikipedia 2018,2019-02-10
+santa_fe,Gerardo Bedoya,0,2019-02-10,0,Wikipedia 2019,2019-05-08
+santa_fe,Patricio Camps,0,2019-05-08,0,Wikipedia 2019,2019-08-07
+santa_fe,Harold Rivera,0,2019-08-07,0,Wikipedia 2019,2021-08-22
+santa_fe,Grigori Méndez,0,2021-08-22,0,Wikipedia 2021,2021-11-25
+santa_fe,Martín Cardetti,0,2021-11-25,0,Wikipedia 2022,2022-04-25
+santa_fe,Grigori Méndez,1,2022-04-25,0,Wikipedia 2022,2022-05-19
+santa_fe,Alfredo Arias,0,2022-05-19,0,Wikipedia 2022,2022-12-23
+santa_fe,Harold Rivera,0,2022-12-23,0,Wikipedia 2023,2023-05-12
+santa_fe,Gerardo Bedoya,1,2023-05-12,0,Wikipedia 2023,2023-06-28
+santa_fe,Hubert Bodhert,0,2023-06-28,0,Wikipedia 2023,2023-10-09
+santa_fe,Pablo Peirano,0,2023-10-09,0,Wikipedia 2023,2025-02-26
+santa_fe,Francisco López / Róbinson Zapata,1,2025-02-26,0,Wikipedia 2025,2025-03-30
+santa_fe,Jorge Bava,0,2025-03-30,0,Wikipedia 2025,2025-09-24
+santa_fe,Francisco López / Grigori Méndez,1,2025-09-24,0,Wikipedia 2025,2025-12-08
+santa_fe,Pablo Repetto,0,2025-12-08,0,Wikipedia 2026,
+tolima,Alberto Gamero,0,2016-11-01,1,anterior a los datos,2016-12-23
+tolima,Gregorio Pérez,0,2016-12-23,0,Wikipedia 2017,2017-02-10
+tolima,Óscar Héctor Quintabani,0,2017-02-10,0,Wikipedia 2017,2017-06-06
+tolima,José Eugenio Hernández,0,2017-06-06,0,Wikipedia 2017,2017-08-22
+tolima,Alberto Gamero,0,2017-08-22,0,Wikipedia 2017,2019-12-06
+tolima,Hernán Torres,0,2019-12-06,0,Wikipedia 2020,2023-04-24
+tolima,Carlos Castro,1,2023-04-24,0,Wikipedia 2023,2023-04-29
+tolima,Juan Cruz Real,0,2023-04-29,0,Wikipedia 2023,2023-09-07
+tolima,José Arastey,1,2023-09-07,0,Wikipedia 2023,2023-09-18
+tolima,David González,0,2023-09-18,0,Wikipedia 2023,2025-01-04
+tolima,Ismael Rescalvo,0,2025-01-04,0,Wikipedia 2025,2025-06-22
+tolima,Lucas González,0,2025-06-22,0,Wikipedia 2025,2026-06-30
+tolima,Sebastián Oliveros,0,2026-06-30,0,Wikipedia 2026,2026-09-28
+tolima,Luis Fernando Suárez,0,2026-09-28,0,Wikipedia 2026,

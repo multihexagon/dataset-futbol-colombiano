@@ -1,0 +1,44 @@
+anio,torneo,equipo,saliente,forma_salida,fecha_vacante,posicion,entrante,interino_entrante,fecha_nombramiento
+2019,Apertura,Millonarios,Miguel Ángel Russo,Mutual consent,2018-11-11,Pre-season,Jorge Luis Pinto,0,2018-11-13
+2019,Apertura,Deportivo Cali,Gerardo Pelusso,,2018-11-11,,Lucas Pusineri,0,2018-12-02
+2019,Apertura,Deportivo Pasto,Jairo Enríquez,End of caretaker spell,2018-11-11,,Alexis García,0,2018-11-28
+2019,Apertura,Jaguares,Julio Méndez,,2018-11-11,,John Jairo Bodmer,0,2018-11-12
+2019,Apertura,Atlético Bucaramanga,Óscar Serrano,,2018-11-21,,Flabio Torres,0,2018-11-21
+2019,Apertura,Cúcuta Deportivo,Lucas Pusineri,Signed by Deportivo Cali,2018-12-02,,Sebastián Méndez,0,2018-12-24
+2019,Apertura,Junior,Julio Comesaña,End of contract,2018-12-19,,Luis Fernando Suárez,0,2018-12-21
+2019,Apertura,La Equidad,Luis Fernando Suárez,Signed by Junior,2018-12-20,,Humberto Sierra,0,2018-12-26
+2019,Apertura,Santa Fe,Guillermo Sanguinetti,Mutual consent,2019-02-10,20th,Gerardo Bedoya,0,2019-02-10
+2019,Apertura,Atlético Bucaramanga,Flabio Torres,Sacked,2019-02-18,19th,Carlos Giraldo,0,2019-02-18
+2019,Apertura,Rionegro Águilas,Jorge Luis Bernal,Mutual consent,2019-03-01,20th,Sergio Guzmán,1,2019-03-01
+2019,Apertura,Rionegro Águilas,Sergio Guzmán,End of caretaker spell,2019-03-11,20th,Ever Hugo Almeida,0,2019-03-11
+2019,Apertura,Jaguares,John Jairo Bodmer,Resigned,2019-03-14,17th,Óscar Upegui,0,2019-03-15
+2019,Apertura,Atlético Huila,Dayron Pérez,Mutual consent,2019-03-18,18th,Luis Fernando Herrera,0,2019-03-19
+2019,Apertura,Rionegro Águilas,Ever Hugo Almeida,Resigned,2019-04-04,20th,Eduardo Cruz,1,2019-04-04
+2019,Apertura,Independiente Medellín,Octavio Zambrano,Sacked,2019-04-05,13th,Ricardo Calle,1,2019-04-05
+2019,Apertura,América de Cali,Fernando Castro,,2019-04-15,5th,Jersson González,1,2019-04-15
+2019,Apertura,Atlético Bucaramanga,Carlos Giraldo,,2019-04-23,13th,Óscar Serrano,1,2019-04-24
+2019,Apertura,Junior,Luis Fernando Suárez,,2019-05-03,4th,Luis Grau,1,2019-05-03
+2019,Apertura,Junior,Luis Grau,End of caretaker spell,2019-05-05,7th,Julio Comesaña,0,2019-05-05
+2019,Apertura,Independiente Medellín,Ricardo Calle,,2019-05-05,9th,Alexis Mendoza,0,2019-05-14
+2019,Apertura,Atlético Bucaramanga,Óscar Serrano,,2019-05-08,17th,Hernán Torres,0,2019-05-09
+2019,Apertura,Cúcuta Deportivo,Sebastián Méndez,Mutual consent,2019-05-08,11th,Pablo Garabello,0,2019-05-10
+2019,Apertura,Santa Fe,Gerardo Bedoya,Replaced,2019-05-08,20th,Patricio Camps,0,2019-04-12
+2019,Apertura,Atlético Nacional,Paulo Autuori,Resigned,2019-05-24,"4th, Group B",Alejandro Restrepo,1,2019-05-24
+2019,Finalizacion,América de Cali,Jersson González,End of caretaker spell,2019-06-05,Pre-tournament,Alexandre Guimarães,0,2019-06-13
+2019,Finalizacion,Atlético Nacional,Alejandro Restrepo,,2019-06-05,,Juan Carlos Osorio,0,2019-06-10
+2019,Finalizacion,Unión Magdalena,Harold Rivera,Mutual consent,2019-06-05,,Pedro Sarmiento,0,2019-06-12
+2019,Finalizacion,Rionegro Águilas,Eduardo Cruz,End of caretaker spell,2019-06-12,,Flabio Torres,0,2019-06-12
+2019,Finalizacion,Santa Fe,Patricio Camps,Mutual consent,2019-08-07,20th,Harold Rivera,0,2019-08-07
+2019,Finalizacion,Cúcuta Deportivo,Pablo Garabello,,2019-08-13,9th,Guillermo Sanguinetti,0,2019-08-14
+2019,Finalizacion,Atlético Huila,Luis Fernando Herrera,Sacked,2019-08-13,11th,Jorge Luis Bernal,0,2019-08-15
+2019,Finalizacion,Jaguares,Óscar Upegui,Resigned,2019-08-27,16th,John Jairo Bodmer,1,2019-08-27
+2019,Finalizacion,La Equidad,Humberto Sierra,,2019-08-31,19th,Guillermo Rivera,1,2019-09-01
+2019,Finalizacion,Independiente Medellín,Alexis Mendoza,,2019-09-02,15th,Aldo Bobadilla,0,2019-09-04
+2019,Finalizacion,Atlético Bucaramanga,Hernán Torres,,2019-09-09,14th,Sergio Novoa,1,2019-09-09
+2019,Finalizacion,Deportivo Pasto,Alexis García,,2019-09-15,10th,Jairo Enríquez,1,2019-09-16
+2019,Finalizacion,Unión Magdalena,Pedro Sarmiento,Sacked,2019-09-16,20th,Carlos Silva,0,2019-09-16
+2019,Finalizacion,Envigado,Eduardo Lara,Mutual consent,2019-09-23,16th,José Arastey,1,2019-09-23
+2019,Finalizacion,Jaguares,John Jairo Bodmer,End of caretaker spell,2019-09-30,20th,Juan Cruz Real,0,2019-09-30
+2019,Finalizacion,Deportivo Pasto,Jairo Enríquez,,2019-10-02,12th,Octavio Zambrano,0,2019-10-02
+2019,Finalizacion,Patriotas,Diego Corredor,Training trip,2019-10-03,12th,Nelson Gómez,0,2019-10-03
+2019,Finalizacion,Atlético Huila,Jorge Luis Bernal,Sacked,2019-10-26,19th,Dayron Pérez,1,2019-10-26
